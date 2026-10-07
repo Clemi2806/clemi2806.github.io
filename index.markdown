@@ -2,7 +2,7 @@
 layout: home
 ---
 
-## Publications
+## Publications {#publications}
 
 During my work as a Student Assistant in the [SemImpact](https://campus.aau.at/cris/project/0f4de0c6886a6b1501886bf96f2c00d7/) project, I contributed to the following publications:
 
@@ -95,7 +95,39 @@ During my work as a Student Assistant in the [SemImpact](https://campus.aau.at/c
   </div>
 </div>
 
-## Projects
+## Education {#education}
+
+<div class="education">
+  <div class="education-degree">PhD in Informatics (in progress)</div>
+  <div class="education-institution">University of Klagenfurt</div>
+  <div class="education-period">2026 – Present</div>
+  <div class="education-description">
+    Research focus: Software Engineering, Software Testing, Program Analysis<br/>
+    Advisor: Dr. Martin Pinzger
+  </div>
+</div>
+
+<div class="education">
+  <div class="education-degree">Master (Dipl.-Ing.) in Informatics <span class="education-honor">— with distinction</span></div>
+  <div class="education-institution">University of Klagenfurt</div>
+  <div class="education-period">2024 – 2026</div>
+  <div class="education-description">
+    Specialization in Software Engineering<br/>
+    Master's Thesis: Generating Property-Based Tests for Java Methods
+  </div>
+</div>
+
+<div class="education">
+  <div class="education-degree">B.Sc. in Applied Informatics <span class="education-honor">— with distinction</span></div>
+  <div class="education-institution">University of Klagenfurt</div>
+  <div class="education-period">2021 – 2024</div>
+  <div class="education-description">
+    Specialization in Software Engineering<br/>
+    Bachelor's Thesis: Web API Evolution Management in GitLab
+  </div>
+</div>
+
+## Projects {#projects}
 
 <div class="project">
     <div class="project-title">

@@ -171,3 +171,99 @@ footer {
     font-size: 0.9em;
     color: #888;
 }
+
+.education {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.education-degree {
+    font-weight: 600;
+}
+
+.education-honor {
+    font-size: 0.8em;
+    font-weight: 500;
+    color: #059669;
+}
+
+.education-institution {
+    font-size: 0.95em;
+    color: #555;
+}
+
+.education-period {
+    font-size: 0.9em;
+    color: #777;
+}
+
+.education-description {
+    font-size: 0.95rem;
+    color: #555;
+    margin-top: 6px;
+    line-height: 1.5;
+}
+
+/* Table of contents sidebar */
+$toc-breakpoint: 1100px;
+
+.page-layout {
+    display: flex;
+    gap: 40px;
+}
+
+.main-content {
+    flex: 1 1 auto;
+    min-width: 0; // prevents long tag/link content from forcing this wider than its track
+}
+
+.toc {
+    display: none;
+}
+
+.toc ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-left: 2px solid #e5e7eb;
+}
+
+.toc li {
+    margin-bottom: 10px;
+}
+
+.toc-link {
+    display: block;
+    padding: 4px 12px;
+    margin-left: -2px;
+    font-size: 0.9rem;
+    color: #555;
+    border-left: 2px solid transparent;
+}
+
+.toc-link:hover {
+    color: #10b981;
+}
+
+.toc-link.active {
+    color: #10b981;
+    font-weight: 600;
+    border-left-color: #10b981;
+}
+
+@media (min-width: $toc-breakpoint) {
+    .container {
+        max-width: 1120px; // 900px (today's content width) + 180px sidebar + 40px gap
+    }
+
+    .toc {
+        display: block;
+        flex: 0 0 180px;
+        align-self: flex-start; // sticky needs a non-stretched box to actually track scroll
+        position: sticky;
+        top: 40px;
+    }
+}
