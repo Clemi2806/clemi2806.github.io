@@ -20,7 +20,7 @@
 
 title: Clemens Bauer
 description: >- # this means to ignore newlines until "baseurl:"
-  Hi, I'm Clemens, a computer science student and enthusiast.
+  Hi, I'm Clemens, a university assistant and PhD candidate in the [Software Engineering Research Group (SERG)](https://www.aau.at/en/isys/serg/) at the [University of Klagenfurt](https://www.aau.at/en/).
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 

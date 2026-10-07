@@ -8,6 +8,31 @@ During my work as a Student Assistant in the [SemImpact](https://campus.aau.at/c
 
 <div class="publication">
   <div class="publication-title">
+    Generating accurate OpenAPI descriptions from Java source code  
+  </div>
+  <div class="publication-authors">
+    Alexander Lercher, David Jamnig, Christian Macho, Clemens Bauer, Martin Pinzger
+  </div>
+  <div class="publication-venue">
+    Journal of Systems and Software,
+    Volume 244,
+    2027,
+    113122,
+    ISSN 0164-1212
+  </div>
+  <div class="meta">
+    <div class="tag">OpenAPI Specification</div>
+    <div class="tag">Source Code Analysis</div>
+    <div class="tag">REST APIs</div>
+  </div>
+  <div class="links">
+    <a href="https://doi.org/10.1016/j.jss.2026.113122">View paper</a>
+    <a href="https://github.com/MSA-API-Management">GitHub</a>
+  </div>
+</div>
+
+<div class="publication">
+  <div class="publication-title">
     Generating Property-Based Tests for Java Methods
   </div>
   <div class="publication-authors">
@@ -66,27 +91,6 @@ During my work as a Student Assistant in the [SemImpact](https://campus.aau.at/c
   </div>
   <div class="links">
     <a href="https://doi.org/10.1109/SANER64311.2025.00083">View paper</a>
-    <a href="https://github.com/MSA-API-Management">GitHub</a>
-  </div>
-</div>
-
-<div class="publication">
-  <div class="publication-title">
-    Generating Accurate OpenAPI Descriptions from Java Source Code
-  </div>
-  <div class="publication-authors">
-    Alexander Lercher, Christian Macho, Clemens Bauer, Martin Pinzger
-  </div>
-  <div class="publication-venue">
-    arXiv preprint (2024)
-  </div>
-  <div class="meta">
-    <div class="tag">OpenAPI Specification</div>
-    <div class="tag">Source Code Analysis</div>
-    <div class="tag">REST APIs</div>
-  </div>
-  <div class="links">
-    <a href="https://arxiv.org/abs/2410.23873">View paper</a>
     <a href="https://github.com/MSA-API-Management">GitHub</a>
   </div>
 </div>
