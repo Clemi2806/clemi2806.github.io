@@ -4,7 +4,50 @@ layout: home
 
 ## Publications {#publications}
 
-During my work as a Student Assistant in the [SemImpact](https://campus.aau.at/cris/project/0f4de0c6886a6b1501886bf96f2c00d7/) project, I contributed to the following publications:
+My research focuses on software testing and program analysis, in particular automated test generation, property-based testing, and REST API evolution. Below is a list of my publications:
+
+<div class="publication">
+  <div class="publication-title">
+    Generating Property-Based Regression Tests from Source Code Semantics
+  </div>
+  <div class="publication-authors">
+    Clemens Bauer, Johann Glock, Martin Pinzger
+  </div>
+  <div class="publication-venue">
+    arXiv preprint (2026)
+  </div>
+  <div class="meta">
+    <div class="tag">Property-Based Testing</div>
+    <div class="tag">Regression Testing</div>
+    <div class="tag">Test Generation</div>
+    <div class="tag">Symbolic Execution</div>
+  </div>
+  <div class="links">
+    <a href="https://arxiv.org/abs/2611.32636">View paper</a>
+  </div>
+</div>
+
+<div class="publication">
+  <div class="publication-title">
+    Teralizer: A Tool for Generalizing JUnit Tests into Property-Based jqwik Tests
+  </div>
+  <div class="publication-authors">
+    Johann Glock, Clemens Bauer, Martin Pinzger
+  </div>
+  <div class="publication-venue">
+    arXiv preprint (2026)
+  </div>
+  <div class="meta">
+    <div class="tag">Test Generalization</div>
+    <div class="tag">Property-Based Testing</div>
+    <div class="tag">Symbolic Execution</div>
+    <div class="tag">Tool</div>
+  </div>
+  <div class="links">
+    <a href="https://arxiv.org/abs/2611.19242">View paper</a>
+    <a href="https://github.com/glockyco/Teralizer">GitHub</a>
+  </div>
+</div>
 
 <div class="publication">
   <div class="publication-title">
